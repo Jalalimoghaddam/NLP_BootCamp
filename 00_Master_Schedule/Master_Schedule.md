@@ -10,3 +10,11 @@
 | Advanced systems | 13–16 | Advanced RAG, agents, multimodal, MLOps, final project |
 
 Assessments: sessions 24, 48, 72, 96. Session ordering may change according to prerequisites and progress.
+
+## Session log
+
+| Session | Date | Topic | Status |
+|---|---|---|---|
+| 11 | 2026-12-12 | Regular Expressions & Writing a Tokenizer | Instruction completed; targeted review planned |
+
+Session 11 covered character classes, quantifiers, groups, normalization, regex tokenizers, pattern ordering, and token frequency. Follow-up review: capturing groups, output data structures, and independent implementation. Cumulative notes should include practical and research applications alongside each concept.
